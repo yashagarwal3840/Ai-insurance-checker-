@@ -1,0 +1,6 @@
+{
+  "name": "PolicyCheck AI",
+  "description": "Translate complex insurance policies into plain English instantly with AI. Upload your policy PDF and get an easy-to-read explanation of coverage, deductibles, red flags, and limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
